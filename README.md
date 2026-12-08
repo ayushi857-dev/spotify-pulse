@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="Spotify Pulse Banner" width="100%"/>
-
+<img src="docs/assets/spotify-pulse-banner.svg" alt="Spotify Pulse Banner" width="100%"/>
 # Spotify Pulse
 
 ### Interactive Music Analytics & Data Intelligence Dashboard
