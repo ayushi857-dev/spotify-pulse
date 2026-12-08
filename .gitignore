@@ -22,4 +22,3 @@ __pycache__/
 
 # Generated data (regenerate with: python pipeline/build_data.py)
 # Kept out of version control since it's derived from data/raw/*.csv.
-web/public/data/*.json
