@@ -1,0 +1,6 @@
+# Python dependencies for the data pipeline (pipeline/build_data.py)
+# and the original analysis script (analysis/spotify_analysis.py).
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12

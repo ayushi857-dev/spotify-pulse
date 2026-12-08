@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build output
+web/dist/
+outputs/
+
+# Environment
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated data (regenerate with: python pipeline/build_data.py)
+# Kept out of version control since it's derived from data/raw/*.csv.
+web/public/data/*.json

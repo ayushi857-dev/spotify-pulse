@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Spotify Pulse banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0b0b"/>
+      <stop offset="100%" stop-color="#0f1a13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#1ed760" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1ed760" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1ed760"/>
+      <stop offset="100%" stop-color="#0d7a33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <!-- Equalizer bars: a real-feeling waveform, tallest left-of-center -->
+  <g transform="translate(60,215)">
+    <g fill="url(#barFade)">
+      <!-- heights chosen to read as an audio pulse, not a literal chart -->
+      <rect x="0"   y="-38"  width="7" height="38" rx="3.5"/>
+      <rect x="12"  y="-58"  width="7" height="58" rx="3.5"/>
+      <rect x="24"  y="-82"  width="7" height="82" rx="3.5"/>
+      <rect x="36"  y="-120" width="7" height="120" rx="3.5"/>
+      <rect x="48"  y="-150" width="7" height="150" rx="3.5"/>
+      <rect x="60"  y="-170" width="7" height="170" rx="3.5"/>
+      <rect x="72"  y="-140" width="7" height="140" rx="3.5"/>
+      <rect x="84"  y="-100" width="7" height="100" rx="3.5"/>
+      <rect x="96"  y="-70"  width="7" height="70" rx="3.5"/>
+      <rect x="108" y="-48"  width="7" height="48" rx="3.5"/>
+      <rect x="120" y="-30"  width="7" height="30" rx="3.5"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(230,108)" fill="#f2f4f3" font-family="Figtree, 'Segoe UI', system-ui, sans-serif">
+    <text x="0" y="0" font-size="52" font-weight="800" letter-spacing="-0.5">Spotify Pulse</text>
+    <text x="2" y="38" font-size="20" font-weight="500" fill="#9ba4a0">Streaming intelligence, built from real artist data</text>
+  </g>
+
+  <!-- stat chips -->
+  <g font-family="Figtree, 'Segoe UI', system-ui, sans-serif" font-weight="700" font-size="18" fill="#1ed760">
+    <g transform="translate(232,196)">
+      <rect x="-14" y="-24" width="150" height="40" rx="20" fill="#ffffff0f" stroke="#ffffff22"/>
+      <text x="6" y="2">500 artists</text>
+    </g>
+    <g transform="translate(400,196)">
+      <rect x="-14" y="-24" width="150" height="40" rx="20" fill="#ffffff0f" stroke="#ffffff22"/>
+      <text x="6" y="2">23 genres</text>
+    </g>
+    <g transform="translate(568,196)">
+      <rect x="-14" y="-24" width="160" height="40" rx="20" fill="#ffffff0f" stroke="#ffffff22"/>
+      <text x="6" y="2">43 countries</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+@import '@fontsource-variable/figtree';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-ink text-fg font-sans antialiased;
+  background-image:
+    radial-gradient(900px 420px at 78% -120px, rgba(30, 215, 96, 0.13), transparent 70%),
+    radial-gradient(700px 380px at -10% 20%, rgba(152, 135, 239, 0.07), transparent 70%);
+  background-attachment: fixed;
+  font-feature-settings: 'ss01', 'cv11';
+}
+.num { font-variant-numeric: tabular-nums; }
+
+/* Visible keyboard focus everywhere */
+:focus-visible { outline: 2px solid #1ed760; outline-offset: 2px; border-radius: 6px; }
+
+::selection { background: rgba(30, 215, 96, 0.35); }
+
+* { scrollbar-width: thin; scrollbar-color: #2f3335 transparent; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #2f3335; border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+
+.glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.skeleton {
+  background: linear-gradient(90deg, #1b1d1e 0%, #26292b 50%, #1b1d1e 100%);
+  background-size: 800px 100%;
+  @apply animate-shimmer rounded-lg;
+}
+
+/* Recharts: keep default focus ring subtle, labels readable */
+.recharts-wrapper:focus, .recharts-surface:focus { outline: none; }
+.recharts-text { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
