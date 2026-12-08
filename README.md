@@ -3,20 +3,12 @@
 
 <img src="docs/assets/spotify-pulse-banner.svg" alt="Spotify Pulse Banner" width="100%"/>
 
+
 # Spotify Pulse
 
 ### Interactive Music Analytics & Data Intelligence Dashboard
 
 **Transforming raw music data into meaningful insights through interactive analytics, beautiful visualizations, and data storytelling.**
-
-<br/>
-
-<p>
-  <a href="http://localhost:5173/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_DASHBOARD-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Explore Dashboard"/>
-  </a>
-</p>
-
 <p>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
